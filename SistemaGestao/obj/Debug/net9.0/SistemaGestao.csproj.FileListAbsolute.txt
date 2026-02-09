@@ -1,0 +1,14 @@
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\bin\Debug\net9.0\SistemaGestao.exe
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\bin\Debug\net9.0\SistemaGestao.deps.json
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\bin\Debug\net9.0\SistemaGestao.runtimeconfig.json
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\bin\Debug\net9.0\SistemaGestao.dll
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\bin\Debug\net9.0\SistemaGestao.pdb
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.AssemblyInfoInputs.cache
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.AssemblyInfo.cs
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.csproj.CoreCompileInputs.cache
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.dll
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\refint\SistemaGestao.dll
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.pdb
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\SistemaGestao.genruntimeconfig.cache
+C:\Users\Juan Riquelme\Documentos\projetoGestaoSimplesCSHARP\SistemaGestao\obj\Debug\net9.0\ref\SistemaGestao.dll
